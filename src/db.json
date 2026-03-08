@@ -1,0 +1,64 @@
+{
+  "todos": [
+    {
+      "id": "1",
+      "title": "Купить продукты",
+      "completed": false
+    },
+    {
+      "id": "4334",
+      "title": "Совместная работа",
+      "completed": false
+    },
+    {
+      "id": "5cb2",
+      "title": "Учится, Учится, Учится!",
+      "completed": false
+    },
+    {
+      "id": "ba8e",
+      "title": "Я-класс, повторить",
+      "completed": false
+    },
+    {
+      "id": "4b21",
+      "title": "json server start",
+      "completed": false
+    },
+    {
+      "id": "6dcc",
+      "title": "Решить задачу",
+      "completed": false
+    },
+    {
+      "id": "0a89",
+      "title": "java script",
+      "completed": false
+    }
+  ],
+  "posts": [
+    {
+      "id": "1",
+      "title": "a title",
+      "views": 100
+    },
+    {
+      "id": "2",
+      "title": "another title",
+      "views": 200
+    }
+  ],
+  "комментарии": [
+    {
+      "id": " 1 ",
+      "text": " комментарий к посту 1 ",
+      "postId": " 1 "
+    },
+    {
+      "id": " 2 ",
+      "text": " другой комментарий к посту 1 ",
+      "postId": " 1 "
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
